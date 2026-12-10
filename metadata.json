@@ -1,0 +1,6 @@
+{
+  "name": "AlgoAtlas",
+  "description": "Searchable interactive visualizer, pseudocode walkthrough, multi-language code reference (Java, Python, C), and time complexity analyzer for search and sorting algorithms across data structures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
